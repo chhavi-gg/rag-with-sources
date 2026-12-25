@@ -51,6 +51,7 @@ def answer(question, passages, ask=None):
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # So emoji also work when you save the output to a file on Windows.
     question = " ".join(sys.argv[1:]) or "How long can I keep a headset?"
     model = ask_gemini if os.environ.get("GEMINI_API_KEY") else None
     if model is None:
