@@ -1,6 +1,6 @@
 # RAG With Sources
 
-![A question finds one line in a handbook, and the answer points back to that line](docs/cover.jpg)
+![Find lines, check the source is real, then answer or say so](docs/cover.jpg)
 
 Ask your documents a question and get an answer that shows exactly where it came from. If the answer isn't there, it says so.
 
@@ -17,16 +17,6 @@ You can keep a headset for 7 days. [1]
 ```
 
 Without a key it shows the best passage as it is. Set `GEMINI_API_KEY` ([get one here](https://aistudio.google.com/apikey)) and a model writes the answer from the passages.
-
-```mermaid
-flowchart LR
-    Q[Question] --> S[Find the best passages]
-    S -- nothing found --> N[Say so]
-    S --> M[Model answers from them]
-    M --> C{Sources real?}
-    C -- yes --> A[Show answer and sources]
-    C -- no --> N
-```
 
 ## Three rules that keep it honest
 
