@@ -1,0 +1,10 @@
+[
+  {"question": "How long can I keep a headset?", "file": "borrowing.md", "line": 4},
+  {"question": "What happens if I return it late?", "file": "borrowing.md", "line": 6},
+  {"question": "How much space do I need?", "file": "safety.md", "line": 3},
+  {"question": "How do I clean the lenses?", "file": "safety.md", "line": 6},
+  {"question": "Is the lab open on Friday?", "file": "visits.md", "line": 3},
+  {"question": "Can I bring a guest?", "file": "visits.md", "line": 5},
+  {"question": "I feel dizzy, what should I do?", "file": "safety.md", "line": 5},
+  {"question": "Who won the cricket match?", "file": null, "line": null}
+]
